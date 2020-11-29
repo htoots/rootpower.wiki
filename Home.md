@@ -16,7 +16,7 @@ Upon googling what ssdt.aml is, I found out that the abbreviation means `Seconda
 
 I decompiled this using a tool called [maciASL](https://github.com/acidanthera/MaciASL)
 
-## Step 3: Checking through the decompiled file
+## Step 3: Checking through the decompiled file and cracking the flag
 
 Inside this file (decompile.txt), I found a hardcoded sequence of codes.
 ```

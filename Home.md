@@ -6,7 +6,7 @@ To start off, the challenge gives you a VM image and your mission is to figure o
 
 First thing I did was mount the image given and attempt to find interesting files. For me, an interesting file would be a file that has been recently **edited**, as these files are usually the ones that would have been changed for CTF purposes. 
 
-```find mnt/ -newermt $(date +%Y-%m-%d -d 'June 1') -type f -print > files.txt```
+```find mnt/ -newermt $(date +%Y-%m-%d -d 'July 2') -type f -print > files.txt```
 
 One interesting file this returned was `initramfs-linux.img`. From what it seems, they messed with the kernel image. From this image, I found the next file called `ssdt.aml`
 
